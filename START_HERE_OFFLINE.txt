@@ -1,0 +1,15 @@
+STUDYGEN AI — QUICK START (NO OLLAMA / NO API KEY)
+
+1. Extract this ZIP.
+2. Open the extracted study_material_quiz_generator folder in VS Code.
+3. Open Terminal > New Terminal.
+4. If your existing venv folder is present, skip environment creation. Otherwise run: py -m venv venv
+5. Install dependencies (first time only):
+   .\venv\Scripts\python.exe -m pip install -r requirements.txt
+6. Terminal 1: .\venv\Scripts\python.exe -m uvicorn specialist_agent:app --host 127.0.0.1 --port 8001
+7. Terminal 2: .\venv\Scripts\python.exe app.py
+8. Open http://127.0.0.1:5000
+9. Upload lecture PDF/DOCX/TXT or paste notes and click Generate.
+
+No Ollama installation, model download, OpenAI API key, or API credits are needed.
+Keep both server terminals open while using the website.
